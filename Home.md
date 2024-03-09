@@ -8,3 +8,34 @@
 
 ![image](https://github.com/TheD0ubleC/MusicalMoments/assets/143760576/78943de2-2812-48b5-98a7-42dba6ea5c38)
 ## 第二步:配置MM(Musical Moments)</h2>
+### [下载最新版本](https://github.com/TheD0ubleC/MusicalMoments/releases/tag/Release)
+下载完成后需全部解压到任意同一位置
+
+ ### 首次启动会进入引导页(主页)
+
+![image](https://github.com/TheD0ubleC/MusicalMoments/assets/143760576/402b2b7e-7a79-49e9-bfe9-9171cd731be4)
+
+#### 虚拟声卡
+请先安装VB虚拟声卡 你可以用压缩包内自带的“VB”文件夹中的安装程序 也可以在MM内点击“点我下载”来下载最新版本的VB
+
+(注:版本过新可能会导致MM无法正常使用 但VB基本上不会更新)
+
+安装成功后可在MM中点击“重新检测”来判断是否成功安装
+
+![image](https://github.com/TheD0ubleC/MusicalMoments/assets/143760576/abd85c55-806b-4db4-af9c-78a6315adbe9)
+
+如果安装VB时弹出该消息框请使用管理员运行安装程序
+
+### 绑定音频设备与按键
+
+请按下图进行操作
+
+![image](https://github.com/TheD0ubleC/MusicalMoments/assets/143760576/c8a90cd7-9604-4f67-b16a-6fe8e0220298)
+
+导入一个音频 你可以直接在“音频”页拖入
+
+右键你导入的音频 选择“设为播放项” 
+
+![image](https://github.com/TheD0ubleC/MusicalMoments/assets/143760576/38277b5e-34dd-4a24-b15d-604802b6f70e)
+
+#### 游戏/语音工具内配置
